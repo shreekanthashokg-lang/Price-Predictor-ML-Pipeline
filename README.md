@@ -366,7 +366,7 @@ POSSIBLE ANALYTICAL VISUALIZATIONS INCLUDES :
 7. Price vs Units Sold
 8. Category Performance Dashboard
 
-The visualizations are automatically generated into:
+THE VUSUALIZATIONS ARE AUTOMATICALLY GENERATED INTO :
 
 ```text
 reports/figures/
