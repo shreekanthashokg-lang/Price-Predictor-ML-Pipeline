@@ -279,7 +279,7 @@ THE DATASET CONTAINS PRODUCTS distributed across **7 E-COMMERCE categories**.
 
 THE CATEGORY INFORMATION category information is important because products belonging to different categories can have significantly different pricing patterns.
 
-CATEGORY-Level Information is therefore incorporated into the feature engineering process.
+CATEGORY-LEVEL INFOROMATION IS THEREFORE INCORPORATED INTO THE FEATURE ENGINEERING PROCESS. 
 
 ---
 
