@@ -356,11 +356,11 @@ The project contains **8 visualization functions** designed to communicate impor
 
 POSSIBLE ANALYTICAL VISUALIZATIONS INCLUDES :
 
-1. Sales by Category
+1. SALES BY CATEGORY
 2. Average Price by Category
 3. Units Sold by Category
 4. Customer Rating Distribution
-5. Price Distribution
+5. PRICE DISTRIBUTION
 6. Sales Distribution
 7. Price vs Units Sold
 8. Category Performance Dashboard
