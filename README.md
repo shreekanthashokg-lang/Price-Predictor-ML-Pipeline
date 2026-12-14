@@ -352,7 +352,7 @@ THE ANALYSIS FOCUSES ON :
 
 # 📈 DATA VISUALIZATION
 
-The project contains **8 visualization functions** designed to communicate important business insights.
+THIS PROJECT CONTAINS **8 visualization functions** DESIGNED TO COMMUNICATE IMPORTANT BUSINESS INSIGHTS. 
 
 POSSIBLE ANALYTICAL VISUALIZATIONS INCLUDES :
 
