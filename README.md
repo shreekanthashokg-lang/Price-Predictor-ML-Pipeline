@@ -40,7 +40,7 @@ THE PROJECT USES A **SYNTHETIC DATASET CONTAINING 800 E-COMMERCE TRANSACTIONS AC
 
 THE MACHINE LEARNING component treats **`price` as the target variable** and uses transaction, product, category, RATTING, sales, and engineered statistical features to predict the expected product price.
 
-THE ENTIRE WORKFLOW IS IMPLEMENTED AS A Reusable Python pipeline so that the same feature engineering and preprocessing logic can be applied during both **model training and inference**.
+THE ENTIRE WORKFLOW IS IMPLEMENTED AS A REUSABLE PYTHON PIPELINE SO THAT THE  same feature engineering and preprocessing logic can be applied during both **model training and inference**.
 
 ---
 
