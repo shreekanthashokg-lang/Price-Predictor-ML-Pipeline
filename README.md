@@ -275,7 +275,7 @@ Sales = $150 × 3
 
 # 🏷️ PRODUCT CATEGORIES
 
-THE DATASET CONTAINS PRODUCTS distributed across **7 E-COMMERCE categories**.
+THE DATASET CONTAINS PRODUCTS DISTRIBUTING ACROSS **7 E-COMMERCE categories**.
 
 THE CATEGORY INFORMATION category information is important because products belonging to different categories can have significantly different pricing patterns.
 
