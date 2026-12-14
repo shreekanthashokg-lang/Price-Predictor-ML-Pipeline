@@ -277,7 +277,7 @@ Sales = $150 × 3
 
 THE DATASET CONTAINS PRODUCTS distributed across **7 E-COMMERCE categories**.
 
-The category information is important because products belonging to different categories can have significantly different pricing patterns.
+THE CATEGORY INFORMATION category information is important because products belonging to different categories can have significantly different pricing patterns.
 
 CATEGORY-Level Information is therefore incorporated into the feature engineering process.
 
@@ -502,7 +502,7 @@ with:
 n_estimators = 200
 ```
 
-Random Forest is selected because it can effectively model:
+RANDOM FOREST IS SELECTED BECAUSE IT CAN EFFECTIVELY MODEL:
 
 * Nonlinear relationships
 * Feature interactions
