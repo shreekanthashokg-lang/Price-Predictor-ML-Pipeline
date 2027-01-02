@@ -406,7 +406,7 @@ THESE FEATURES ALLOW THE MODEL TO  capture potential time-related patterns.
 
 # 💰 PRICE BINNING
 
-Price values are divided into meaningful price tiers.
+PRICE VALUES ARE DIVIDED ARE INTO  MEANINGFULL Price tiers.
 
 FOR EXAMPLE:
 
