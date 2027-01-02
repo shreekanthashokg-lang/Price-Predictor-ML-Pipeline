@@ -772,7 +772,7 @@ cat_total_units
 cat_sales_share
 ```
 
-depend on category-level historical information.
+DEPEND ON CATEGORY-LEVEL HISTORICAL INFORMATION. 
 
 Therefore, in a production environment, these statistics should be calculated from a controlled reference/training dataset or feature store rather than recalculated inconsistently for every new transaction.
 
