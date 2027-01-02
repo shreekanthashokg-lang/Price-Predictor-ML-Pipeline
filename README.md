@@ -370,7 +370,7 @@ THE VUSUALIZATIONS ARE AUTOMATICALLY GENERATED INTO :
 reports/figures/
 ```
 
-This makes the project suitable for both GitHub presentation and portfolio demonstration.
+THIS MAKES THE PROJECT SUITABLE FOR BOTH GUTHUB PRESENTATION AND PORTFOLIO DEMONSTRATION. 
 
 ---
 
