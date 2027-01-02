@@ -329,7 +329,7 @@ THE ANALYSIS FOCUSES ON :
 
 ### CUSTOMER RATING ANALYSIS 
 
-* Rating distribution
+* RATING DISTRIBUTIONS
 * Average rating
 * Missing ratings
 * Relationship between ratings and sales
